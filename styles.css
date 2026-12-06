@@ -165,7 +165,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .rate span{font-size:13.5px;color:var(--muted);white-space:nowrap}
 
 /* multipliers */
-.mult-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.mult-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .mult{padding:20px;border-radius:18px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
 .pct{font:800 24px/1 var(--display);letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:6px;white-space:nowrap}
 .pct.gold{background:linear-gradient(120deg,#f6dd8f,#c99a33);-webkit-background-clip:text;background-clip:text}
@@ -367,6 +367,7 @@ td:not(:first-child),th:not(:first-child){white-space:nowrap}
 
 /* responsive */
 @media (max-width:1080px){
+  .mult-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rates{grid-template-columns:repeat(3,minmax(0,1fr))}
   .levels{grid-template-columns:repeat(3,minmax(0,1fr))}
   .road{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}

@@ -52,6 +52,7 @@ code{background:var(--panel2);border:1px solid var(--line);padding:1px 6px;borde
 .muted{color:var(--muted)}
 .note{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:15px;margin-top:24px;max-width:860px}
 .note .i{margin-top:3px;color:var(--purple)}
+.note.stack{margin-top:10px}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead-sm{color:var(--muted);font-size:18px;margin:16px 0 24px}
 

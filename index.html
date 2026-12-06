@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- head:start -->
+<title>WebSoul: What's your internet age?</title>
+<meta name="description" content="WebSoul turns how long you've been online into an OG Score paid in $SOUL. Connect X, GitHub, Reddit, YouTube, Discord and NotesApp, get your Age Card, and keep earning.">
+<meta name="theme-color" content="#070816">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WebSoul: What's your internet age?">
+<meta property="og:description" content="Your time online is worth something. Find your OG Score and get your Age Card.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="assets/favicon/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- head:end -->
+</head>
+<body>
+<!-- body:start -->
+<!-- icons:start -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<!-- Lucide icons (ISC), Simple Icons brand marks (CC0) -->
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /><circle cx="12" cy="8" r="6" /></symbol>
+<symbol id="i-badge-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m4.9 4.9 14.2 14.2" /></symbol>
+<symbol id="i-calculator" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2" /><line x1="8" x2="16" y1="6" y2="6" /><line x1="16" x2="16" y1="14" y2="18" /><path d="M16 10h.01" /><path d="M12 10h.01" /><path d="M8 10h.01" /><path d="M12 14h.01" /><path d="M8 14h.01" /><path d="M12 18h.01" /><path d="M8 18h.01" /></symbol>
+<symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /><path d="m9 16 2 2 4-4" /></symbol>
+<symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /><path d="M8 14h.01" /><path d="M12 14h.01" /><path d="M16 14h.01" /><path d="M8 18h.01" /><path d="M12 18h.01" /><path d="M16 18h.01" /></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+<symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol>
+<symbol id="i-circle-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /><path d="M12 17h.01" /></symbol>
+<symbol id="i-coins" viewBox="0 0 24 24"><circle cx="8" cy="8" r="6" /><path d="M18.09 10.37A6 6 0 1 1 10.34 18" /><path d="M7 6h1v4" /><path d="m16.71 13.88.7.71-2.82 2.82" /></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z" /><path d="M5 21h14" /></symbol>
+<symbol id="i-dices" viewBox="0 0 24 24"><rect width="12" height="12" x="2" y="10" rx="2" ry="2" /><path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" /><path d="M6 18h.01" /><path d="M10 14h.01" /><path d="M15 6h.01" /><path d="M18 9h.01" /></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></symbol>
+<symbol id="i-fingerprint" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" /><path d="M14 13.12c0 2.38 0 6.38-1 8.88" /><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" /><path d="M2 12a10 10 0 0 1 18-6" /><path d="M2 16h.01" /><path d="M21.8 16c.2-2 .131-5.354 0-6" /><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" /><path d="M8.65 22c.21-.66.45-1.32.57-2" /><path d="M9 6.8a6 6 0 0 1 9 5.2v2" /></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></symbol>
+<symbol id="i-gamepad-2" viewBox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11" /><line x1="8" x2="8" y1="9" y2="13" /><line x1="15" x2="15.01" y1="12" y2="12" /><line x1="18" x2="18.01" y1="10" y2="10" /><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" /></symbol>
+<symbol id="i-id-card" viewBox="0 0 24 24"><path d="M16 10h2" /><path d="M16 14h2" /><path d="M6.17 15a3 3 0 0 1 5.66 0" /><circle cx="9" cy="11" r="2" /><rect x="2" y="5" width="20" height="14" rx="2" /></symbol>
+<symbol id="i-key-round" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" /><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" /><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" /></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" /><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" /></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+<symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z" /><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></symbol>
+<symbol id="i-percent" viewBox="0 0 24 24"><line x1="19" x2="5" y1="5" y2="19" /><circle cx="6.5" cy="6.5" r="2.5" /><circle cx="17.5" cy="17.5" r="2.5" /></symbol>
+<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></symbol>
+<symbol id="i-scan-face" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><path d="M8 14s1.5 2 4 2 4-2 4-2" /><path d="M9 9h.01" /><path d="M15 9h.01" /></symbol>
+<symbol id="i-shield-alert" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="M12 8v4" /><path d="M12 16h.01" /></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /><path d="M20 3v4" /><path d="M22 5h-4" /><path d="M4 17v2" /><path d="M5 18H3" /></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" /><path d="M13 5v2" /><path d="M13 17v2" /><path d="M13 11v2" /></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /><path d="M4 22h16" /><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" /><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" /><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" /></symbol>
+<symbol id="i-user-plus" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><line x1="19" x2="19" y1="8" y2="14" /><line x1="22" x2="16" y1="11" y2="11" /></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+<symbol id="i-vault" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" /><circle cx="7.5" cy="7.5" r=".5" fill="currentColor" /><path d="m7.9 7.9 2.7 2.7" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /><path d="m13.4 10.6 2.7-2.7" /><circle cx="7.5" cy="16.5" r=".5" fill="currentColor" /><path d="m7.9 16.1 2.7-2.7" /><circle cx="16.5" cy="16.5" r=".5" fill="currentColor" /><path d="m13.4 13.4 2.7 2.7" /><circle cx="12" cy="12" r="2" /></symbol>
+<symbol id="i-vote" viewBox="0 0 24 24"><path d="m9 12 2 2 4-4" /><path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z" /><path d="M22 19H2" /></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" /><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+<symbol id="b-discord" viewBox="0 0 24 24"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></symbol>
+<symbol id="b-facebook" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+<symbol id="b-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+<symbol id="b-google" viewBox="0 0 24 24"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></symbol>
+<symbol id="b-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+<symbol id="b-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+<symbol id="b-reddit" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></symbol>
+<symbol id="b-telegram" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></symbol>
+<symbol id="b-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+<symbol id="b-x" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+<symbol id="b-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+</svg>
+<!-- icons:end -->
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="WebSoul home">
+      <img src="assets/logo-mark.svg" alt="" width="26" height="36">
+      <span>WebSoul</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#score">OG Score</a>
+      <a href="#earn">Earn</a>
+      <a href="#token">$SOUL</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <a class="btn btn-sm" href="#waitlist">Join the waitlist</a>
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg><!-- script.js swaps to #i-x when open --></button>
+    <nav class="menu" id="menu" aria-label="All sections" hidden>
+      <a href="#score">OG Score</a>
+      <a href="#multipliers">Multipliers</a>
+      <a href="#tiers">Tiers</a>
+      <a href="#earn">Earn</a>
+      <a href="#agecard">Age Card</a>
+      <a href="#verify">18+ badges</a>
+      <a href="#token">$SOUL</a>
+      <a href="#pass">The Pass</a>
+      <a href="#launchpad">Launchpad</a>
+      <a href="#app">Inside the app</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#waitlist">Join the waitlist</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero band" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill"><svg class="i"><use href="#i-sparkles"/></svg> Your internet age, paid in $SOUL</p>
+      <h1>What's your internet age?</h1>
+      <p class="lead">Your time online is worth something. WebSoul reads how long you've been on X, GitHub, Reddit, YouTube, Discord and NotesApp, turns it into an <strong>OG Score paid in $SOUL</strong>, and gives you an Age Card that proves when you got online.</p>
+      <div class="cta-row">
+        <a class="btn" href="#waitlist">Check your internet age <svg class="i"><use href="#i-arrow-right"/></svg></a>
+        <a class="btn btn-ghost" href="#score">How the score works</a>
+      </div>
+      <div class="connect">
+        <span class="connect-label">Connect to verify</span>
+        <ul class="logo-row" aria-label="Base platforms">
+          <li title="X"><svg class="b c-x"><use href="#b-x"/></svg></li>
+          <li title="GitHub"><svg class="b c-gh"><use href="#b-github"/></svg></li>
+          <li title="Reddit"><svg class="b c-reddit"><use href="#b-reddit"/></svg></li>
+          <li title="YouTube"><svg class="b c-yt"><use href="#b-youtube"/></svg></li>
+          <li title="Discord"><svg class="b c-discord"><use href="#b-discord"/></svg></li>
+          <li title="NotesApp"><span class="na">na</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="hero-card" aria-label="Sample Age Card">
+      <div class="agecard">
+        <div class="ac-top">
+          <img src="assets/logo-mark.svg" alt="" width="22" height="31">
+          <b>WebSoul</b>
+          <span class="chip chip-tier"><svg class="i"><use href="#i-crown"/></svg> Influencer</span>
+        </div>
+        <div class="ac-who">
+          <div class="avatar" aria-hidden="true">A</div>
+          <div><div class="ac-handle">@ada.online</div><div class="ac-sub">Top 12% · 88% of users are younger</div></div>
+        </div>
+        <div class="ac-stats">
+          <div><span class="k"><svg class="i"><use href="#i-calendar-days"/></svg> On web since</span><span class="v">2011</span></div>
+          <div><span class="k"><svg class="i"><use href="#i-users"/></svg> Audience</span><span class="v">52,400</span></div>
+          <div class="ac-score"><span class="k"><svg class="i"><use href="#i-flame"/></svg> OG Score</span><span class="v grad" data-count="371924">371,924</span><span class="unit">$SOUL</span></div>
+        </div>
+        <div class="ac-badges">
+          <span class="badge b-gold"><svg class="i"><use href="#i-award"/></svg> Gold</span>
+          <span class="badge b-pro"><svg class="i"><use href="#i-star"/></svg> Pro</span>
+          <span class="badge b-green"><svg class="i"><use href="#i-id-card"/></svg> 18+ ID Verified <small>Gov ID</small></span>
+        </div>
+        <div class="ac-foot"><span>websoul.app/c/@ada.online</span><span>Sample card</span></div>
+      </div>
+      <img class="hero-coin" src="assets/soul-coin.svg" alt="" width="96" height="96">
+    </figure>
+  </div>
+</section>
+
+<!-- FACTS -->
+<section class="facts band" aria-label="Key facts">
+  <div class="wrap facts-grid">
+    <div><b>100B</b><span>$SOUL total supply</span></div>
+    <div><b>Base</b><span>Chain for $SOUL</span></div>
+    <div><b>COIN / $SOUL</b><span>Every coin's trading pair</span></div>
+    <div><b>1B or 10B</b><span>Supply options for new coins</span></div>
+  </div>
+</section>
+
+<!-- OG SCORE -->
+<section class="band" id="score">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Your OG Score, in five steps</h2>
+      <p>Older accounts score more. Your oldest platform counts in full, every other platform adds 20%, and multipliers stack on top.</p>
+    </div>
+    <div class="score-grid">
+      <ol class="steps">
+        <li><span class="ico"><svg class="i"><use href="#i-link"/></svg></span><div><b>Connect your base platforms</b><p>Each one is worth years × its rate. NotesApp counts days × 2,200.</p></div></li>
+        <li><span class="ico"><svg class="i"><use href="#i-crown"/></svg></span><div><b>Highest counts at 100%</b><p>Your strongest platform is counted in full.</p></div></li>
+        <li><span class="ico"><svg class="i"><use href="#i-layers"/></svg></span><div><b>Others count at 20%</b><p>Add them together. That's your Base.</p></div></li>
+        <li><span class="ico"><svg class="i"><use href="#i-percent"/></svg></span><div><b>Add your multipliers</b><p>They add up, they don't multiply each other. Capped at +100%.</p></div></li>
+        <li><span class="ico"><svg class="i"><use href="#i-calculator"/></svg></span><div><b>Final = Base × (1 + multipliers)</b><p>Paid in $SOUL.</p></div></li>
+      </ol>
+
+      <div class="panel example" aria-label="Worked example">
+        <div class="ex-title"><svg class="i"><use href="#i-calculator"/></svg> Worked example</div>
+        <div class="ex-rows">
+          <div class="ex-row"><span class="plat"><svg class="b c-x"><use href="#b-x"/></svg> X since 2011</span><span class="bar"><i style="width:100%"></i></span><span class="num">150,000</span><span class="tag">100%</span></div>
+          <div class="ex-row"><span class="plat"><span class="na na-sm">na</span> NotesApp, 66 days</span><span class="bar"><i style="width:19.4%"></i><i class="ghost" style="width:77.4%"></i></span><span class="num">29,040</span><span class="tag">20% of 145,200</span></div>
+          <div class="ex-row"><span class="plat"><svg class="b c-gh"><use href="#b-github"/></svg> GitHub since 2015</span><span class="bar"><i style="width:14.7%"></i><i class="ghost" style="width:58.7%"></i></span><span class="num">22,000</span><span class="tag">20% of 110,000</span></div>
+        </div>
+        <div class="ex-sum"><span>Base</span><b>201,040</b></div>
+        <div class="mults" aria-label="Multipliers in this example">
+          <span>NotesApp Stack +25%</span><span>Multi-Base, 3 bases +30%</span><span>Gold +10%</span><span>Pro +10%</span><span>Verified X + IG +10%</span>
+        </div>
+        <div class="ex-final">
+          <div><span class="muted">201,040 × 1.85</span><span class="eq">+85% total</span></div>
+          <div class="final"><b class="grad">371,924</b> <span>$SOUL</span></div>
+        </div>
+        <p class="fine">With Enterprise instead of Pro: +95%, 392,028 $SOUL. Example as of Dec 6, 2026; the calculator uses today's date.</p>
+      </div>
+    </div>
+
+    <div class="rates">
+      <div class="rate"><svg class="b c-x"><use href="#b-x"/></svg><b>X</b><span>10,000 / year</span></div>
+      <div class="rate"><svg class="b c-gh"><use href="#b-github"/></svg><b>GitHub</b><span>10,000 / year</span></div>
+      <div class="rate"><svg class="b c-reddit"><use href="#b-reddit"/></svg><b>Reddit</b><span>8,000 / year</span></div>
+      <div class="rate"><svg class="b c-yt"><use href="#b-youtube"/></svg><b>YouTube</b><span>8,000 / year</span></div>
+      <div class="rate"><svg class="b c-discord"><use href="#b-discord"/></svg><b>Discord</b><span>8,000 / year</span></div>
+      <div class="rate"><span class="na">na</span><b>NotesApp</b><span>2,200 / day</span></div>
+    </div>
+    <p class="note"><svg class="i"><use href="#i-circle-help"/></svg> NotesApp went live on Oct 1. More than 30 days active gives a floor of 120,000 $SOUL.</p>
+  </div>
+</section>
+
+<!-- MULTIPLIERS -->
+<section class="band alt" id="multipliers">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Multipliers add up, capped at +100%</h2>
+      <p>+25% and +20% and +10% make +55%, so Final = Base × 1.55. Never Base × 1.25 × 1.20 × 1.10.</p>
+    </div>
+    <div class="mult-grid">
+      <div class="mult"><span class="pct">+25%</span><b>NotesApp Stack</b><p>NotesApp over 30 days plus another base over 2 years.</p></div>
+      <div class="mult"><span class="pct">+20% / +30%</span><b>Multi-Base</b><p>2 or more bases +20%. 3 or more +30%.</p></div>
+      <div class="mult"><span class="pct crimson">+5%</span><b>Crimson badge</b><p>NotesApp email, phone and 30 days active.</p></div>
+      <div class="mult"><span class="pct gold">+10%</span><b>Gold badge</b><p>Crimson plus Gov ID and 90 days. Replaces Crimson.</p></div>
+      <div class="mult"><span class="pct">+10%</span><b>Pro</b><p>Monthly subscription. Vault rate +20%.</p></div>
+      <div class="mult"><span class="pct">+20%</span><b>Enterprise</b><p>Teams and DAOs. Vault +40%. Replaces Pro.</p></div>
+      <div class="mult"><span class="pct">+10% each</span><b>History</b><p><span class="mini"><svg class="b c-li"><use href="#b-linkedin"/></svg><svg class="b c-google"><use href="#b-google"/></svg><svg class="b c-ig"><use href="#b-instagram"/></svg></span> LinkedIn 2y+, Google 3y, Instagram first post over 2y.</p></div>
+      <div class="mult"><span class="pct">+5% / +10%</span><b>TikTok and Telegram</b><p><span class="mini"><svg class="b c-tt"><use href="#b-tiktok"/></svg><svg class="b c-tg"><use href="#b-telegram"/></svg></span> TikTok first video over 2y. Telegram over 2y with Premium or NFT.</p></div>
+      <div class="mult"><span class="pct">+5% each</span><b>Verified elsewhere</b><p>Verified on X, IG, YouTube, TikTok, GitHub, LinkedIn, Discord or Telegram. Max +15%.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIERS -->
+<section class="band" id="tiers">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Your audience sets your tier</h2>
+      <p>Audience is the followers and members you own or admin. Facebook personal profiles never count.</p>
+    </div>
+    <ul class="aud-row" aria-label="Audience sources">
+      <li><svg class="b c-x"><use href="#b-x"/></svg>X</li>
+      <li><svg class="b c-tg"><use href="#b-telegram"/></svg>Telegram via @WebSoulBot</li>
+      <li><span class="na na-sm">na</span>NotesApp, auto</li>
+      <li><svg class="b c-li"><use href="#b-linkedin"/></svg>LinkedIn</li>
+      <li><svg class="b c-fb"><use href="#b-facebook"/></svg>Facebook Page or Group (admin)</li>
+      <li><svg class="b c-yt"><use href="#b-youtube"/></svg>YouTube</li>
+      <li><svg class="b c-ig"><use href="#b-instagram"/></svg>Instagram</li>
+    </ul>
+    <div class="tiers">
+      <div class="tier" style="--h:1"><span class="t-aud">0 to 49,999</span><b>Starter</b><p>Vault, Daily, Spins</p><span class="supply"><em>1B</em></span></div>
+      <div class="tier" style="--h:2"><span class="t-aud">50,000+</span><b>Influencer</b><p>+10% launchpad, Age Card badge</p><span class="supply"><em>1B</em><em>10B</em></span></div>
+      <div class="tier" style="--h:3"><span class="t-aud">200,000+</span><b>Leader</b><p>+25% launchpad, Creator Channel</p><span class="supply"><em>1B</em><em>10B</em></span></div>
+      <div class="tier" style="--h:4"><span class="t-aud">500,000+</span><b>Legend</b><p>+50% launchpad, 0.75% fee</p><span class="supply"><em>1B</em><em>10B</em></span></div>
+      <div class="tier" style="--h:5"><span class="t-aud">1,000,000+</span><b>Regent</b><p>+100% launchpad, 0.75% fee, Phase 6 Partner</p><span class="supply"><em>1B</em><em>10B</em></span></div>
+    </div>
+    <p class="note"><svg class="i"><use href="#i-lock"/></svg> A new coin is 1B or 10B, nothing in between. 10B unlocks at Influencer, because a 10B coin needs a real audience. Example: 15k Telegram + 20k Facebook Page + 15k NotesApp = 50k, Influencer.</p>
+  </div>
+</section>
+
+<!-- EARN -->
+<section class="band alt" id="earn">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Keep earning every day</h2>
+      <p>A Vault that fills by the hour, a daily check-in, tasks, friends, spins and leagues. No tracking.</p>
+    </div>
+    <div class="earn-grid">
+      <div class="earn-cards">
+        <div class="ecard big"><span class="ico"><svg class="i"><use href="#i-vault"/></svg></span><b>Vault</b><span class="amt">1,500 / hour</span><p>Claim every 8 hours. Pro, Enterprise and the Pass raise the rate.</p></div>
+        <div class="ecard big"><span class="ico"><svg class="i"><use href="#i-calendar-check"/></svg></span><b>Daily check-in</b><span class="amt">2,500 to 25,000</span><p>Rises each day of your streak, up to 25,000 on day 7.</p>
+          <div class="streak" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="d7">7</i></div></div>
+        <div class="ecard"><span class="ico"><svg class="i"><use href="#i-gamepad-2"/></svg></span><b>Daily tasks</b><p>Play Age Climb +5,000. Create a token +10,000. First trade +5,000.</p></div>
+        <div class="ecard"><span class="ico"><svg class="i"><use href="#i-megaphone"/></svg></span><b>Weekly tasks</b><p>NotesApp reacts, shares, notes and comments, about 70,000. Social follows and reposts. Resets Monday.</p></div>
+        <div class="ecard"><span class="ico"><svg class="i"><use href="#i-user-plus"/></svg></span><b>Friends</b><p>10% of their earnings forever, plus 5,000 and a bonus spin when they finish L1.</p></div>
+        <div class="ecard"><span class="ico"><svg class="i"><use href="#i-trophy"/></svg></span><b>Leagues</b><p><span class="league">Stone</span><span class="league">Bronze</span><span class="league">Silver</span><span class="league">Gold</span><span class="league dia">Diamond</span> Top 10 Diamond split 5M weekly.</p></div>
+      </div>
+      <figure class="phone">
+        <img src="assets/screens/02-vault-daily-tasks.jpg" alt="Vault and daily tasks screen" width="540" height="1150" loading="lazy">
+      </figure>
+    </div>
+
+    <h3 class="sub">Five levels</h3>
+    <ol class="levels">
+      <li><span class="lv">L1</span><p>Age Check, 1 base, wallet, 4 tasks</p><b>Vault + Daily</b></li>
+      <li><span class="lv">L2</span><p>75% of weekly tasks, 1 qualifying friend</p><b>Spins + Leagues</b></li>
+      <li><span class="lv">L3</span><p>75% of tasks for 2 weeks, Age Climb 3×</p><b>Pass + early Launchpad</b></li>
+      <li><span class="lv">L4</span><p>L3 plus 3 qualifying friends</p><b>10B supply (Influencer+)</b></li>
+      <li><span class="lv og">L5 OG</span><p>L4 plus a 30-day streak</p><b>Creator Channel + API</b></li>
+    </ol>
+    <p class="note"><svg class="i"><use href="#i-users"/></svg> A friend counts if they're on NotesApp over 30 days or joined through your link, or if they finish 75% of weekly tasks, the daily check-in and a Vault claim.</p>
+  </div>
+</section>
+
+<!-- AGE CARD -->
+<section class="band" id="agecard">
+  <div class="wrap two">
+    <figure class="phone">
+      <img src="assets/screens/04-age-card.jpg" alt="Age Card screen" width="540" height="1150" loading="lazy">
+    </figure>
+    <div>
+      <h2>An Age Card that proves it</h2>
+      <p class="lead-sm">Your card lives at <code>websoul.app/c/@username</code> and inside NotesApp. It shows when you got online and what backs it.</p>
+      <ul class="checks">
+        <li><svg class="i"><use href="#i-check"/></svg> On web since, OG Score, and the share of users younger than you</li>
+        <li><svg class="i"><use href="#i-check"/></svg> Wallet, audience, tier, your Top X% and links</li>
+        <li><svg class="i"><use href="#i-check"/></svg> 18+ badge with its source, Crimson or Gold, Pro or Enterprise</li>
+      </ul>
+      <div class="panel post">
+        <div class="post-head"><span class="na">na</span><b>Post it as a Note on NotesApp</b></div>
+        <div class="post-rows">
+          <div><span>Post the card</span><b>+25,000</b></div>
+          <div><span>50+ reactions</span><b>+25,000</b></div>
+          <div><span>10+ shares</span><b>+25,000</b></div>
+          <div class="tot"><span>Most you can earn</span><b class="grad">75,000 $SOUL</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 18+ -->
+<section class="band alt" id="verify">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>18+ badges always show their source</h2>
+      <p>Only Green and Blue unlock coin creation and large trades.</p>
+    </div>
+    <div class="badges-grid">
+      <div class="vbadge green"><span class="ico"><svg class="i"><use href="#i-shield-check"/></svg></span><b>Green · 18+ ID Verified</b><p>Gov ID or NotesApp KYC.</p><span class="unl">Regent, Launchpad, large withdrawals</span></div>
+      <div class="vbadge blue"><span class="ico"><svg class="i"><use href="#i-badge-check"/></svg></span><b>Blue · 18+ Verified</b><p>Strict 18+ app: bank, fintech KYC or Gov eID.</p><span class="unl">Badge and Launchpad</span></div>
+      <div class="vbadge grey"><span class="ico"><svg class="i"><use href="#i-eye"/></svg></span><b>Grey · Self-reported</b><p>Facebook birthday only.</p><span class="unl">A soft signal. No 10B, no Regent</span></div>
+      <div class="vbadge none"><span class="ico"><svg class="i"><use href="#i-ban"/></svg></span><b>No badge</b><p>Not verified.</p><span class="unl">No Launchpad, no large trades</span></div>
+    </div>
+    <div class="panel anticheat">
+      <div><h3>Hard to fake</h3><p>To cheat you'd have to fake your account dates, 30 days of NotesApp activity, a 50k+ audience and an 18+ ID, all at once.</p></div>
+      <ul>
+        <li><svg class="i"><use href="#i-wallet"/></svg> Wallet age vs social age</li>
+        <li><svg class="i"><use href="#i-fingerprint"/></svg> Device fingerprint</li>
+        <li><svg class="i"><use href="#i-mail"/></svg> Email age</li>
+        <li><svg class="i"><use href="#i-shield-alert"/></svg> Shared device or ID flagged</li>
+        <li><svg class="i"><use href="#i-scan-face"/></svg> Mismatched ages go to manual review</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TOKEN -->
+<section class="band" id="token">
+  <div class="wrap">
+    <div class="token-head">
+      <img src="assets/soul-coin.svg" alt="$SOUL coin" width="88" height="88">
+      <div>
+        <h2>$SOUL: 100B on Base</h2>
+        <p>The token you earn, spend and trade every coin against. It launches in Phase 4.</p>
+      </div>
+    </div>
+
+    <div class="alloc" aria-label="Allocation of 100B $SOUL">
+      <div class="alloc-bar">
+        <i style="width:55%;--c:#8B5CF6"></i><i style="width:15%;--c:#3B82F6"></i><i style="width:12%;--c:#22D3EE"></i><i style="width:10%;--c:#C084FC"></i><i style="width:8%;--c:#64748B"></i>
+      </div>
+      <div class="alloc-legend">
+        <div><i style="--c:#8B5CF6"></i><b>55B</b><span>Community and airdrop: age, tasks, leagues, Meme Contest</span></div>
+        <div><i style="--c:#3B82F6"></i><b>15B</b><span>Liquidity, paired with $SOUL</span></div>
+        <div><i style="--c:#22D3EE"></i><b>12B</b><span>Ecosystem and Launchpad</span></div>
+        <div><i style="--c:#C084FC"></i><b>10B</b><span>Team, 12-month lock, then monthly</span></div>
+        <div><i style="--c:#64748B"></i><b>8B</b><span>Treasury and buyback: 25% of revenue buys back; 60% burned, 40% to stakers</span></div>
+      </div>
+    </div>
+
+    <div class="token-grid">
+      <div class="panel">
+        <h3><svg class="i"><use href="#i-flame"/></svg> Sinks</h3>
+        <p class="muted">Goal: 60 to 70% of earned $SOUL spent back within 90 days.</p>
+        <div class="tbl-wrap"><table>
+          <thead><tr><th>Sink</th><th>Cost</th><th>Burned</th></tr></thead>
+          <tbody>
+            <tr><td>Game entry</td><td>5k to 50k</td><td>40%</td></tr>
+            <tr><td>Create a coin</td><td>50k</td><td>100%</td></tr>
+            <tr><td>Trades</td><td>1% fee</td><td>0.5%</td></tr>
+            <tr><td>Boosts (the Pass is free)</td><td>Varies</td><td>50%</td></tr>
+            <tr><td>Promotion auction</td><td>Your bid</td><td>50%</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+      <div class="panel">
+        <h3><svg class="i"><use href="#i-percent"/></svg> Fees and limits</h3>
+        <ul class="kv">
+          <li><span>Trade fee</span><b>1%: 0.5% to the creator, 0.5% to buyback and burn</b></li>
+          <li><span>Legend and Regent</span><b>0.75% trade fee</b></li>
+          <li><span>Per coin</span><b>Up to 1% of your $SOUL</b></li>
+          <li><span>All meme coins</span><b>Up to 20% of your $SOUL</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PASS -->
+<section class="band alt" id="pass">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="pill"><svg class="i"><use href="#i-ticket"/></svg> 600,000 Passes, three tiers</p>
+      <h2>The Pass: first come, best tier</h2>
+      <p>You don't apply for a tier. Everyone finishes the same four free steps, and the order you finish in sets your tier. Once a tier is gone, it's gone for good.</p>
+    </div>
+    <div class="ptiers">
+      <article class="ptier genesis">
+        <div class="pt-head"><span class="pt-name">Genesis</span><span class="pt-range">First 100,000 · #1 to #100,000</span></div>
+        <div class="pt-bonus"><b>+25%</b><span>extra $SOUL at distribution</span></div>
+        <ul class="pt-perks">
+          <li><svg class="i"><use href="#i-coins"/></svg><span>Coin creation</span><b>25,000 $SOUL</b></li>
+          <li><svg class="i"><use href="#i-rocket"/></svg><span>Launchpad</span><b>24h early + private rounds</b></li>
+          <li><svg class="i"><use href="#i-vault"/></svg><span>Vault rate</span><b>+40%</b></li>
+          <li><svg class="i"><use href="#i-dices"/></svg><span>Spins</span><b>2×</b></li>
+          <li><svg class="i"><use href="#i-id-card"/></svg><span>Age Card</span><b>Gold frame + Genesis badge</b></li>
+          <li><svg class="i"><use href="#i-lock"/></svg><span>10B coins</span><b>Unlocked if Influencer+</b></li>
+          <li><svg class="i"><use href="#i-vote"/></svg><span>Phase 6</span><b>Partner vote</b></li>
+        </ul>
+      </article>
+      <article class="ptier og">
+        <div class="pt-head"><span class="pt-name">OG</span><span class="pt-range">Next 200,000 · #100,001 to #300,000</span></div>
+        <div class="pt-bonus"><b>+15%</b><span>extra $SOUL at distribution</span></div>
+        <ul class="pt-perks">
+          <li><svg class="i"><use href="#i-coins"/></svg><span>Coin creation</span><b>35,000 $SOUL</b></li>
+          <li><svg class="i"><use href="#i-rocket"/></svg><span>Launchpad</span><b>12h early</b></li>
+          <li><svg class="i"><use href="#i-vault"/></svg><span>Vault rate</span><b>+20%</b></li>
+          <li><svg class="i"><use href="#i-dices"/></svg><span>Spins</span><b>1.5×</b></li>
+          <li><svg class="i"><use href="#i-id-card"/></svg><span>Age Card</span><b>Crimson frame</b></li>
+          <li><svg class="i"><use href="#i-lock"/></svg><span>10B coins</span><b>Unlocked if Influencer+</b></li>
+        </ul>
+      </article>
+      <article class="ptier early">
+        <div class="pt-head"><span class="pt-name">Early</span><span class="pt-range">Next 300,000 · #300,001 to #600,000</span></div>
+        <div class="pt-bonus"><b>+5%</b><span>extra $SOUL at distribution</span></div>
+        <ul class="pt-perks">
+          <li><svg class="i"><use href="#i-coins"/></svg><span>Coin creation</span><b>45,000 $SOUL</b></li>
+          <li><svg class="i"><use href="#i-rocket"/></svg><span>Launchpad</span><b>6h early</b></li>
+          <li><svg class="i"><use href="#i-vault"/></svg><span>Vault rate</span><b>+10%</b></li>
+          <li><svg class="i"><use href="#i-dices"/></svg><span>Spins</span><b>1× (normal)</b></li>
+          <li><svg class="i"><use href="#i-id-card"/></svg><span>Age Card</span><b>Standard frame</b></li>
+        </ul>
+      </article>
+    </div>
+    <p class="note nopass"><svg class="i"><use href="#i-ban"/></svg> No Pass, from #600,001 on: no extra $SOUL, the full 50,000 coin fee, the public Launchpad only and no Vault boost.</p>
+
+    <div class="pass-bottom">
+      <div class="panel pass-how">
+        <h3><svg class="i"><use href="#i-check"/></svg> Get one free, same steps for every tier</h3>
+        <ol class="pass-steps">
+          <li>Pass the Age Check</li>
+          <li>Connect X or Google</li>
+          <li>Finish 5 tasks</li>
+          <li>Invite 2 real friends</li>
+        </ol>
+        <p class="pass-sub">A friend is real if they've been on NotesApp over 30 days, or finish 75% of weekly tasks, the daily check-in and a Vault claim.</p>
+        <ul class="pass-order">
+          <li><span class="t-g">Finish #50,000</span> Genesis</li>
+          <li><span class="t-o">Finish #250,000</span> OG</li>
+          <li><span class="t-e">Finish #500,000</span> Early</li>
+          <li><span class="t-n">Finish #600,001</span> Too late</li>
+        </ul>
+      </div>
+      <div class="panel pass-ex" aria-label="Example on a Base of 201,040 $SOUL">
+        <h3><svg class="i"><use href="#i-calculator"/></svg> What a tier is worth</h3>
+        <p class="muted">The same Base of 201,040 $SOUL, by tier.</p>
+        <div class="pe-rows">
+          <div class="pe-row genesis"><span class="pe-n">Genesis ×1.25</span><span class="pe-bar"><i style="width:80%"></i><i class="bon" style="width:20%"></i></span><b>251,300</b></div>
+          <div class="pe-row og"><span class="pe-n">OG ×1.15</span><span class="pe-bar"><i style="width:80%"></i><i class="bon" style="width:12%"></i></span><b>231,196</b></div>
+          <div class="pe-row early"><span class="pe-n">Early ×1.05</span><span class="pe-bar"><i style="width:80%"></i><i class="bon" style="width:4%"></i></span><b>211,092</b></div>
+          <div class="pe-row none"><span class="pe-n">No Pass</span><span class="pe-bar"><i style="width:80%"></i></span><b>201,040</b></div>
+        </div>
+        <p class="pe-gap">About <b>40,000 $SOUL</b> between Genesis and Early, just for finishing sooner.</p>
+      </div>
+      <figure class="phone">
+        <img src="assets/screens/09-genesis-pass.jpg" alt="Genesis Pass screen" width="540" height="960" loading="lazy">
+      </figure>
+    </div>
+    <p class="fine">Reserving a Pass is free. Tiers and perks follow spec v2.2 and may change before $SOUL launches in Phase 4. The Genesis screen is a design concept, and its numbers are illustrative.</p>
+  </div>
+</section>
+
+<!-- LAUNCHPAD -->
+<section class="band" id="launchpad">
+  <div class="wrap two launch">
+    <div>
+      <h2>Launch a coin, paired with $SOUL</h2>
+      <p class="lead-sm">Verified creators burn 50,000 $SOUL (25,000 to 45,000 with a Pass) to create a coin. It trades on a bonding curve until 80%, then graduates to the Exchange, still as COIN / $SOUL.</p>
+      <div class="supply-pick" role="group" aria-label="Coin supply">
+        <span class="sp on">1B</span>
+        <span class="sp locked"><svg class="i"><use href="#i-lock"/></svg> 10B · Influencer+</span>
+      </div>
+      <div class="curve fig" aria-label="Bonding curve to 80%, then graduate">
+        <svg viewBox="0 0 400 170" preserveAspectRatio="none" aria-hidden="true">
+          <defs><linearGradient id="cv" x1="0" x2="1"><stop offset="0" stop-color="#A855F7"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+          <linearGradient id="cvf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".35"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient></defs>
+          <path d="M0 165 C120 160 220 130 320 40 L320 170 L0 170 Z" fill="url(#cvf)"/>
+          <path id="cvp" d="M0 165 C120 160 220 130 320 40" fill="none" stroke="url(#cv)" stroke-width="3"/>
+          <line x1="320" y1="10" x2="320" y2="170" stroke="#A8A6C8" stroke-dasharray="4 5" stroke-width="1"/>
+          <circle r="6" fill="#fff" class="dot"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear"><mpath href="#cvp"/></animateMotion></circle>
+        </svg>
+        <span class="cv-l1">Bonding curve</span><span class="cv-l2">80% · graduates</span>
+      </div>
+      <ul class="checks">
+        <li><svg class="i"><use href="#i-check"/></svg> Name and ticker 2 to 10 characters. Picture locked at creation.</li>
+        <li><svg class="i"><use href="#i-check"/></svg> Green or Blue 18+ badge required to create.</li>
+        <li><svg class="i"><use href="#i-check"/></svg> No porn: name blocklist, AI description filter, picture moderation.</li>
+        <li><svg class="i"><use href="#i-trophy"/></svg> Meme Contest: 1B a month to the Top 100, from a 12B first-year pool.</li>
+      </ul>
+      <details class="reserved">
+        <summary>Reserved tickers nobody can use</summary>
+        <p>BTC, ETH, SOL, USDT, USDC, TON, DOGE, XRP, ADA, BNB, TRX, LINK, DOT, LTC, BCH, SOUL, WEBSOUL, NOTES, NOTESAPP, NOTESCUBE, NOTESDRAMA</p>
+      </details>
+    </div>
+    <figure class="phone">
+      <img src="assets/screens/03-launchpad.jpg" alt="Launchpad screen" width="540" height="1150" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<!-- SCREENS -->
+<section class="band alt" id="app">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div><h2>Inside the app</h2><p>Design concepts. Numbers on these screens are illustrative.</p></div>
+      <div class="car-btns"><button class="icon-btn" id="prev" aria-label="Previous screen"><svg class="i"><use href="#i-chevron-left"/></svg></button><button class="icon-btn" id="next" aria-label="Next screen"><svg class="i"><use href="#i-chevron-right"/></svg></button></div>
+    </div>
+    <div class="carousel" id="car" tabindex="0" aria-label="App screens">
+      <figure><img src="assets/screens/01-age-check.jpg" alt="Age Check screen" width="540" height="1167" loading="lazy"><figcaption>Age Check</figcaption></figure>
+      <figure><img src="assets/screens/02-vault-daily-tasks.jpg" alt="Vault and daily tasks" width="540" height="1150" loading="lazy"><figcaption>Vault and daily tasks</figcaption></figure>
+      <figure><img src="assets/screens/04-age-card.jpg" alt="Age Card" width="540" height="1150" loading="lazy"><figcaption>Age Card</figcaption></figure>
+      <figure><img src="assets/screens/03-launchpad.jpg" alt="Launchpad" width="540" height="1150" loading="lazy"><figcaption>Launchpad</figcaption></figure>
+      <figure><img src="assets/screens/05-buy-coin.jpg" alt="Buy a coin" width="540" height="1064" loading="lazy"><figcaption>Buy a coin</figcaption></figure>
+      <figure><img src="assets/screens/07-my-coins.jpg" alt="My Coins" width="540" height="1064" loading="lazy"><figcaption>My Coins</figcaption></figure>
+      <figure><img src="assets/screens/08-pass-tiers.jpg" alt="Whitelist Pass with Genesis, OG and Early tiers" width="540" height="1140" loading="lazy"><figcaption>Pass tiers</figcaption></figure>
+      <figure><img src="assets/screens/09-genesis-pass.jpg" alt="Genesis Pass detail" width="540" height="960" loading="lazy"><figcaption>Genesis Pass</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="band" id="roadmap">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Roadmap to 1M active users</h2>
+      <p>Months count from launch.</p>
+    </div>
+    <ol class="road">
+      <li><span class="when">M1-2 · 50k users</span><b>1. Proof</b><p>Age Check, Vault, Daily, Friends</p></li>
+      <li><span class="when">M3-4 · 250k users</span><b>2. Activity</b><p>Weekly tasks, Spins, Leagues, the three-tier Pass, Age Card, Telegram bot</p></li>
+      <li><span class="when">M5-7 · 1M users</span><b>3. Scale</b><p>Reddit and YouTube bases, more multipliers, Creator channels, Age Climb, Facebook verification</p></li>
+      <li class="hl"><span class="when">M8</span><b>4. Token</b><p>$SOUL launch on Base, 100B, Vault staking for 30, 90 or 180 days</p></li>
+      <li><span class="when">M9-11</span><b>5. Exchange and Launchpad</b><p>Create 1B or 10B coins, bonding curve, $SOUL pairs, Meme Contest</p></li>
+      <li><span class="when">M12+</span><b>6. Maturity</b><p>Proof of Age API and Login with WebSoul</p></li>
+    </ol>
+
+    <div class="panel api">
+      <div>
+        <h3><svg class="i"><use href="#i-key-round"/></svg> Proof of Age API</h3>
+        <p>Other apps check a wallet's internet age and pay in $SOUL: 100 per check or 10,000 a month. Age Card embeds, a Partner Dashboard and a 10% revenue share. WebSoul becomes an internet age passport.</p>
+      </div>
+      <pre><code><span class="c-m">GET</span> /age/{wallet}
+
+{ <span class="c-k">"onWebSince"</span>: 2011,
+  <span class="c-k">"tier"</span>: "Influencer",
+  <span class="c-k">"badge18"</span>: "green" }</code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- WAITLIST -->
+<section class="band cta-band" id="waitlist">
+  <div class="wrap cta-in">
+    <img src="assets/logo-mark.svg" alt="" width="64" height="90">
+    <h2>Find out your internet age</h2>
+    <p>Age Check opens in Phase 1. Sign-ups aren't open yet.</p>
+    <div class="cta-row center">
+      <button class="btn" type="button" id="wl">Join the waitlist</button>
+    </div>
+    <p class="wl-msg" id="wl-msg" role="status" hidden>The waitlist isn't open yet. Check back soon.</p>
+    <p class="bot"><svg class="b c-tg"><use href="#b-telegram"/></svg> Telegram: <code>@WebSoulBot</code> · <code>/agecard</code> <code>/audience</code> <code>/post</code> <code>/verify @user</code></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot band">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top"><img src="assets/logo-mark.svg" alt="" width="26" height="36"><span>WebSoul</span></a>
+      <p>What's your internet age?</p>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#score">OG Score</a><a href="#tiers">Tiers</a><a href="#earn">Earn</a><a href="#agecard">Age Card</a><a href="#verify">18+</a><a href="#token">$SOUL</a><a href="#pass">The Pass</a><a href="#launchpad">Launchpad</a><a href="#roadmap">Roadmap</a>
+    </nav>
+    <p class="disclaimer">$SOUL launches in Phase 4 and does not exist yet. Numbers, rules and timelines here follow spec v2.2 and may change. Nothing on this page is an offer, investment advice or a promise of value.</p>
+    <p class="copy">© 2026 WebSoul</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<!-- body:end -->
+</body>
+</html>

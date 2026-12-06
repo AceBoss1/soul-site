@@ -308,6 +308,7 @@ td:not(:first-child),th:not(:first-child){white-space:nowrap}
 .pe-row.genesis b{color:#F2C95C}
 .pe-gap{margin:18px 0 0;font-size:14px;color:var(--muted)}
 .pe-gap b{color:var(--ink)}
+.pe-cap{margin:8px 0 0;font-size:13px}
 
 /* launchpad */
 .supply-pick{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
